@@ -445,6 +445,26 @@ export const TIMED_TESTS: Record<string, TimedTest> = {
       { key: "q20", label: "Question 20 — Inverses", image: "/timed/exp-log-20q-nov15/q20.png" },
     ],
   },
+  "sequences-quiz-dec4": {
+    id: "sequences-quiz-dec4",
+    group: "Unit 3",
+    title: "Unit 3 — Sequences Quiz",
+    description:
+      "10 questions on sequences, arithmetic sequences, factorials, series, and sigma notation (AP 2.1–2.2): five select-all-that-apply and five free-response. For the select-all questions, type the numbers of all correct options; for the free-response questions, show your work on the writing pad under each question and type your final answer in the box. You have 30 minutes. Your work auto-saves as you go and is submitted automatically when time runs out — after that the test is locked and cannot be reopened.",
+    minutes: 30,
+    questions: [
+      { key: "q1", label: "Question 1 — Select all that apply", image: "/timed/sequences-quiz-dec4/q1.png" },
+      { key: "q2", label: "Question 2 — Free response", image: "/timed/sequences-quiz-dec4/q2.png" },
+      { key: "q3", label: "Question 3 — Select all that apply", image: "/timed/sequences-quiz-dec4/q3.png" },
+      { key: "q4", label: "Question 4 — Free response", image: "/timed/sequences-quiz-dec4/q4.png" },
+      { key: "q5", label: "Question 5 — Select all that apply", image: "/timed/sequences-quiz-dec4/q5.png" },
+      { key: "q6", label: "Question 6 — Free response", image: "/timed/sequences-quiz-dec4/q6.png" },
+      { key: "q7", label: "Question 7 — Select all that apply", image: "/timed/sequences-quiz-dec4/q7.png" },
+      { key: "q8", label: "Question 8 — Free response", image: "/timed/sequences-quiz-dec4/q8.png" },
+      { key: "q9", label: "Question 9 — Select all that apply", image: "/timed/sequences-quiz-dec4/q9.png" },
+      { key: "q10", label: "Question 10 — Free response", image: "/timed/sequences-quiz-dec4/q10.png" },
+    ],
+  },
   "growth-decay-drill-1": {
     id: "growth-decay-drill-1",
     group: "Unit 1",
