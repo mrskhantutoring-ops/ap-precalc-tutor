@@ -1682,6 +1682,42 @@ export const QUESTIONS = [
     choices: ["\\(200(8)^{t}\\)", "\\(200(2)^{t/2}\\)", "\\(400(2)^{t}\\)", "\\(200(2)^{2t}\\)"], correctIndex: 3, correctText: "\\(200(2)^{2t}\\)",
     explanation: "Since \\(4 = 2^{2}\\), \\(200(4)^{t} = 200(2^{2})^{t} = 200(2)^{2t}\\).",
   },
+  // ---------- Infinite geometric series MCQs, §2.1 (parallel to her 5 screenshots, added 2026-12-10) ----------
+  {
+    slug: "unit-2-103", title: "Interval of Convergence with a Parameter", subject: "unit-2", section: "2.1", domain: "Sequences", difficulty: "medium",
+    prompt: "Find the interval of convergence for the infinite geometric series \\(\\sum_{n=0}^{\\infty} \\left(\\frac{3k-1}{5}\\right)^n\\).",
+    choices: ["\\(-1 < k < 2\\)", "\\(-\\frac{4}{3} < k < 2\\)", "\\(-2 < k < \\frac{4}{3}\\)", "\\(-\\frac{1}{3} < k < 1\\)"], correctIndex: 1, correctText: "\\(-\\frac{4}{3} < k < 2\\)",
+    explanation: "An infinite geometric series converges when \\(|r| < 1\\). Here \\(r = \\frac{3k-1}{5}\\), so \\(\\left|\\frac{3k-1}{5}\\right| < 1\\), giving \\(|3k-1| < 5\\), so \\(-5 < 3k-1 < 5\\), and \\(-\\frac{4}{3} < k < 2\\).",
+    hint: "A geometric series converges exactly when \\(|r| < 1\\).",
+  },
+  {
+    slug: "unit-2-104", title: "Interval of Convergence from a Common Ratio", subject: "unit-2", section: "2.1", domain: "Sequences", difficulty: "medium",
+    prompt: "Find the interval of convergence for the infinite geometric series with common ratio \\(r = \\frac{5-2k}{3}\\).",
+    choices: ["\\(1 < k < 4\\)", "\\(-1 < k < 4\\)", "\\(1 < k < 2\\)", "\\(-4 < k < 1\\)"], correctIndex: 0, correctText: "\\(1 < k < 4\\)",
+    explanation: "Convergence needs \\(|r| < 1\\), so \\(\\left|\\frac{5-2k}{3}\\right| < 1\\), giving \\(|5-2k| < 3\\), so \\(-3 < 5-2k < 3\\), and \\(1 < k < 4\\).",
+    hint: "Solve \\(|r| < 1\\) for \\(k\\). Remember to flip the inequality when dividing by a negative.",
+  },
+  {
+    slug: "unit-2-105", title: "Sum to Infinity of a Geometric Series", subject: "unit-2", section: "2.1", domain: "Sequences", difficulty: "easy",
+    prompt: "Find the sum to infinity, \\(S_{\\infty}\\), of the series \\(12 - 4 + \\frac{4}{3} - \\frac{4}{9} + \\cdots\\).",
+    choices: ["9", "12", "18", "6"], correctIndex: 0, correctText: "9",
+    explanation: "The first term is \\(a_1 = 12\\) and the common ratio is \\(r = -\\frac{1}{3}\\). Since \\(|r| < 1\\), \\(S_{\\infty} = \\frac{a_1}{1-r} = \\frac{12}{1-(-\\frac{1}{3})} = \\frac{12}{\\frac{4}{3}} = 9\\).",
+    hint: "First find \\(r\\) by dividing any term by the one before it, then use \\(S_{\\infty} = \\frac{a_1}{1-r}\\).",
+  },
+  {
+    slug: "unit-2-106", title: "Finding k from a Sum to Infinity", subject: "unit-2", section: "2.1", domain: "Sequences", difficulty: "medium",
+    prompt: "An infinite geometric series \\(\\sum_{n=0}^{\\infty} 8\\left(\\frac{k}{5}\\right)^n\\) has sum to infinity \\(S_{\\infty} = 10\\). What is the value of \\(k\\)?",
+    choices: ["\\(k = 1\\)", "\\(k = 2\\)", "\\(k = \\frac{5}{2}\\)", "\\(k = \\frac{1}{2}\\)"], correctIndex: 0, correctText: "\\(k = 1\\)",
+    explanation: "The first term is \\(a = 8\\) and \\(r = \\frac{k}{5}\\). So \\(S_{\\infty} = \\frac{8}{1-\\frac{k}{5}} = 10\\), giving \\(1 - \\frac{k}{5} = \\frac{4}{5}\\), so \\(\\frac{k}{5} = \\frac{1}{5}\\) and \\(k = 1\\). (Check: \\(r = \\frac{1}{5}\\), so \\(|r| < 1\\) and the series converges.)",
+    hint: "Use \\(S_{\\infty} = \\frac{a}{1-r}\\) with \\(a = 8\\) and \\(r = \\frac{k}{5}\\), then solve for \\(k\\).",
+  },
+  {
+    slug: "unit-2-107", title: "Convergence and a Sum Condition", subject: "unit-2", section: "2.1", domain: "Sequences", difficulty: "hard",
+    prompt: "An infinite geometric series has first term \\(a_1 = 9\\) and common ratio \\(r = \\frac{k+2}{4}\\). For which value of \\(k\\) does the series converge and have \\(S_{\\infty} > 12\\)?",
+    choices: ["\\(k = -2\\)", "\\(k = 0\\)", "\\(k = 2\\)", "\\(k = -3\\)"], correctIndex: 1, correctText: "\\(k = 0\\)",
+    explanation: "Convergence needs \\(|r| < 1\\), so \\(\\left|\\frac{k+2}{4}\\right| < 1\\), giving \\(-6 < k < 2\\). Also \\(S_{\\infty} = \\frac{9}{1-\\frac{k+2}{4}} = \\frac{36}{2-k} > 12\\), which (for \\(k < 2\\)) gives \\(k > -1\\). So \\(-1 < k < 2\\), and only \\(k = 0\\) fits.",
+    hint: "First find where it converges, then where \\(S_{\\infty} > 12\\), and take the overlap.",
+  },
   // ---------- Unit 1 MCQ set from Faryal's quiz (unit_1_mcq.pdf, added 2026-10-10) ----------
   {
     slug: "unit-1-46", title: "Rational Inequality: Top Zero In, Bottom Zero Out", subject: "unit-1", section: "1.11", domain: "Rational Functions", difficulty: "medium",
